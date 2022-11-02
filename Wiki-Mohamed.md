@@ -15,6 +15,6 @@ tijdens het testen kwam ik er achter dat ook de namen in de prullenmand dropdown
 ## 💻 Integreren
 
 Wij hebben de pagina live op github staan.
-https://ivarschuyt.github.io/your-tribe-squad-page/
+https://modous.github.io/your-tribe-squad-page/
 
 
